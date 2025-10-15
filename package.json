@@ -1,0 +1,15 @@
+{
+  "name": "foodsharing.de",
+  "version": "1.0.0",
+  "description": "foodsharing.de desktop app using electron",
+  "main": "index.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Sarah Vaupel",
+  "license": "AGPL-3.0-or-later",
+  "devDependencies": {
+    "electron": "^38.3.0"
+  }
+}
